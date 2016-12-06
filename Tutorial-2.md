@@ -1,4 +1,4 @@
-If you're following on from [[part one|Tutorial 01]], we have started to explore our world a little using programming commands, and now we want to add our first verb.  Verbs are commands that users can type that execute the code that programmers have written.  We're first going to add the ability to 'look' at our current location.  Right now it does this:
+If you're following on from [[part one|Tutorial 1]], we have started to explore our world a little using programming commands, and now we want to add our first verb.  Verbs are commands that users can type that execute the code that programmers have written.  We're first going to add the ability to 'look' at our current location.  Right now it does this:
 
     look
     I couldn't understand that.
