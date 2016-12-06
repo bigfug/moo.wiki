@@ -71,7 +71,7 @@ With the above code, we are reading properties from the objects:
 Perhaps it would be better to personalise your user object a little.  Let's set its 'name' property:
 
     ;me.name = "bigfug"
-    ;moo.notify( "My name is " .. me.name )me.name )
+    ;moo.notify( "My name is " .. me.name )
     My name is bigfug
 
 Wow, not only did we personalise our user object, we printed out a more interesting response by joining (or concatenating) two strings together using Lua's '..'
