@@ -56,36 +56,38 @@ Press CTRL+S to save the verb and exit the editor.
 Create a "Generic Thing" and store it in the system object.  Here we can use the $root alias we set up right at the beginning.  We also set the new object's location to nowhere:
 
     @create $root named "Generic Thing"
-    ;moo.last.location = o( -1 )
+    ;moo.last.location = -1
     ;moo.system:propadd( "thing", moo.last )
-    
+
+Create a "Generic Character" for non-player characters (NPC's) and store it in the system object
+
+    @create $thing named "Generic Character"
+    ;moo.last.location = -1
+    ;moo.system:propadd( "character", moo.last )
+
 Create a "Generic Player", a "Generic Wizard", store them in the system object, and complete the player hierarchy:
 
-    @create $thing named "Generic Player"
-    ;moo.last.location = o( -1 )
+    @create $character named "Generic Player"
+    ;moo.last.location = -1
     ;moo.system:propadd( "generic_player", moo.last )
 
     ;moo.system.generic_programmer.parent = moo.last
 
     @create $generic_programmer named "Generic Wizard"
-    ;moo.last.location = o( -1 )
+    ;moo.last.location = -1
     ;moo.system:propadd( "generic_wizard", moo.last )
 
     ;moo.me.parent = moo.last
 
-Create a "Generic Room", store it in the system object, and set our location's parent to it
+We rename the current location as "Generic Room", store it in the system object, create a new First Room, and set our location's parent to it
 
-    @create $thing named "Generic Room"
-    ;moo.last.location = o( -1 )
-    ;moo.system:propadd( "room", moo.last )
+    ;moo.here.name = "Generic Room"
+    ;moo.system:propadd( "room", moo.here )
+    ;moo.here.parent = moo.system.thing
 
-    ;moo.here.parent = moo.last
-
-Create a "Generic Character" for non-player characters (NPC's) and store it in the system object
-
-    @create $thing named "Generic Character"
-    ;moo.last.location = o( -1 )
-    ;moo.system:propadd( "character", moo.last )
+    @create $room named "The First Room"
+    ;moo.last.location = -1
+    ;moo.me.location = moo.last
 
 Add the @verbadd verb
 
@@ -175,12 +177,14 @@ Verb code:
         return
     end
 
-    local ObjectName, PropName = string.match( moo.args[ 1 ], "(.*)\.(.*)" )
+    local ObjectName, PropName = string.match( moo.args[ 1 ], "(.*)%.(.*)" )
 
     local Object = moo.find( ObjectName )
 
     if Object == nil then
         moo.notify( "Can't find object " .. ObjectName  )
+
+        return
     end
 
     if Object:prop( PropName ) ~= nil then
