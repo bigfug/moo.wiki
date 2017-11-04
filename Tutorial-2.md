@@ -9,7 +9,7 @@ We could attach it to the room that we're in, which would mean that any user in 
 
 What we want to do is attach it to all rooms in the world, so no matter which room you are in, typing in 'look' will work.
 
-##Object Inheritance
+## Object Inheritance
 
 Here we start on one of the most powerful features of a MOO!
 
@@ -77,7 +77,7 @@ This is object inheritance at work!
 
 You should be aware that when the MOO finds a verb it stops looking, so in our current example it looked for a 'look' verb on the player object (and its parents) and didn't find any, so it moved on to the player's location, where it found the verb we just made on the the location's parent object.  It stopped there and didn't try searching any further.
 
-##Looking Around
+## Looking Around
 
 Currently our 'look' verb doesn't give us any feedback about where we are in the world.  Let's change that by editing the code:
 
