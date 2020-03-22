@@ -2,10 +2,8 @@
 
 The design of this MOO is based on the LambdaMOO project and so has some of the same limitations and system design issues.
 
-* All the data for the MOO world is held in memory
 * It doesn't support running the same world on more than one machine (so no load balancing)
-* It only supports telnet (and websocket) connections
-* It stores the world in a file called moo.dat
+* It currently only supports telnet and websocket connections
 
 ## Tutorials
 
