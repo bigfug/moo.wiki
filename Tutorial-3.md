@@ -1,3 +1,5 @@
+# Player and Support Classes
+
 To begin making our world, we're going to have to add some useful object structure and basic verbs that will make building faster as we progress.  Initially we'll have to enter all commands as a programmer, but we can start adding helper verbs straight away that will gradually replace these direct commands.
 
 We start by setting up an alias for the root object and the 'nowhere' object so we can avoid using their id numbers and also make things more readable:
