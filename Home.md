@@ -1,4 +1,4 @@
-#Welcome to the MOO
+# Welcome to the MOO
 
 The design of this MOO is based on the LambdaMOO project and so has some of the same limitations and system design issues.
 
@@ -7,7 +7,7 @@ The design of this MOO is based on the LambdaMOO project and so has some of the 
 * It only supports telnet (and websocket) connections
 * It stores the world in a file called moo.dat
 
-##Tutorials
+## Tutorials
 
 * [[Tutorial 1]] - Starting from scratch
 * [[Tutorial 2]] - Creating objects and verbs
