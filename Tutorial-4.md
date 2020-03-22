@@ -1,3 +1,5 @@
+# Creating New Rooms
+
 Rooms are just objects like everything else but we need some extra control to handle exits and travelling between them.
 
 To store the exits between rooms, we shall add a new property to the Generic Room that we created in the previous tutorial:
