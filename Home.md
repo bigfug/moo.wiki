@@ -9,3 +9,5 @@ The design of this MOO is based on the LambdaMOO project and so has some of the 
 
 * [[Tutorial 1]] - Starting from scratch
 * [[Tutorial 2]] - Creating objects and verbs
+* [[Tutorial 3]] - Player and support classes
+* [[Tutorial 4]] - Creating new rooms
