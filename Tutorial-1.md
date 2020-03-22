@@ -76,7 +76,7 @@ Perhaps it would be better to personalise your user object a little.  Let's set 
 
 Wow, not only did we personalise our user object, we printed out a more interesting response by joining (or concatenating) two strings together using Lua's '..'
 
-##Adding Properties
+## Adding Properties
 
 Every object in the system has some built-in properties, but we can also add our own!  Let's say we want to introduce the concept of money into the world.  We could add a property called 'money' like so:
 
@@ -111,7 +111,7 @@ Here, we're calling 'method' as a function of 'me' and passing the 'me' user obj
 
 But this is almost certainly going to cause some big problems!  Better to use the semicolon method call format!
 
-##Deleting Properties
+## Deleting Properties
 
 Let's delete the money property again:
 
