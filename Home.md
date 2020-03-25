@@ -22,6 +22,8 @@ There are two applications available to you:
 
 If you are just getting started or want to do some major editing, such as when you're getting started, you should run the Server application.
 
+[[images/artmoo-gui.jpg]]
+
 When you want to deploy your MOO and have it run headless on a server then you can use the Daemon application.
 
 The database and configuration files are the same for both applications so you can edit in the Server and copy the files to the Daemon, and vice versa.
