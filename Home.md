@@ -1,9 +1,17 @@
 # Welcome to the MOO
 
-The design of this MOO is based on the LambdaMOO project and so has some of the same limitations and system design issues.
+This software provides a real-time multi-user text only server with extensions specifically designed for artists that want to experiment with crossing between the virtual world and real world.
 
-* It doesn't support running the same world on more than one machine (so no load balancing)
-* It currently only supports telnet and websocket connections
+You can create rich interactive worlds that visitors can log into remotely from anywhere in the world and communicate with each other as though they're sitting in the same room.
+
+The design of this MOO is somewhat based on the LambdaMOO project.
+
+* It supports Telnet and WebSocket connections, meaning you can connect to it using a command line, a web browser, or any MUD/MOO client
+* It uses the Lua scripting language, commonly used for commercial game engines because it is extremely fast, while proving a high level of functionality
+* In addition to the standard MOO functionality, we have the following extra features:
+   * Access text data from any URL - we use this for getting real-time weather information in Brighton and mirroring it in the game world
+   * Open Sound Control (OSC) support for communicating with a wide range of other software and hardware. When a user presses a button in the virtual world, you can use this to trigger events in the real world
+   * Serial Port support for communicating directly with Arduino boards (or any other hardware).  You can have buttons in the real world triggering actions in the virtual world or vice versa
 
 ## Getting Started
 
@@ -17,6 +25,8 @@ If you are just getting started or want to do some major editing, such as when y
 When you want to deploy your MOO and have it run headless on a server then you can use the Daemon application.
 
 The database and configuration files are the same for both applications so you can edit in the Server and copy the files to the Daemon, and vice versa.
+
+The software compiles on Windows, macOS, and Linux and runs just run on Raspberry Pi.
 
 ## Logging In
 
