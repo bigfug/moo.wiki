@@ -2,8 +2,8 @@ When the MOO is first created, it has just a few predefined objects and only a v
 
 On the very first telnet connection, the MOO creates the following objects by calling ObjectManager::luaMinimal()
 
-    1 - System
-    \- 0 - Root Class
+    0 - Root
+    \- 1 - System Class
      - 2 - The First Room
      - 3 - Wizard (a player object with full system control, placed into the The First Room)
 
