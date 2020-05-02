@@ -72,7 +72,7 @@ https://www.alexmayarts.co.uk
 Enter your username, NEW to register, or GUEST to visit:
 ~~~~
 
-Enter a username of 'sysop' (without quotes) and a password of 'password' (again, without quotes)
+Type in the username 'sysop' (without quotes), press ENTER, then at the password prompt, type in 'password' (again, without quotes), and press ENTER.
 
 You are now logged into the MOO.
 
@@ -86,6 +86,19 @@ As of v1.0.0 there is a default database that has the following features:
 * Chatting (via 'say') and emoting (via 'emote')
 * Adding exits between rooms
 * Creating objects that can be picked up, or locked in place
+
+## Tutorials
+
+Tutorials for using the default database (recommended) are here:
+
+* [Default Database Tutorial #1](https://github.com/bigfug/moo/wiki/Default-Database-Tutorial)
+
+There are also older tutorials for creating a database from scratch. A bit out of date now and aimed more as a low level reference.
+
+* [Tutorial 1](https://github.com/bigfug/moo/wiki/Tutorial-1) - Adding Properties
+* [Tutorial 2](https://github.com/bigfug/moo/wiki/Tutorial-2) - Object Inheritance/Looking Around
+* [Tutorial 3](https://github.com/bigfug/moo/wiki/Tutorial-3) - Player and Support classes
+* [Tutorial 4](https://github.com/bigfug/moo/wiki/Tutorial-4) - Creating Rooms
 
 ## Author
 
